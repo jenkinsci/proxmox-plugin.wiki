@@ -47,6 +47,8 @@ jenkins:
 ```
 
 ## Proxmox node configuration options
+Are defined here the parameters specific to a Proxmox VM Slave. For other parameters generic to all Slave types, please see https://javadoc.jenkins.io/hudson/model/Slave.html
+
 ### datacenterNode - Datacenter Node
 The proxmox server node to use
 
@@ -66,5 +68,3 @@ Snapshot revert can be done after every vm launch (connect etc.) or before every
 
 ### startupWaitingPeriodSeconds - Startup Idle
 Time to wait after revert before connect to virtual machine
-
-For other parameters generic to all Slaves, please see https://javadoc.jenkins.io/hudson/model/Slave.html
