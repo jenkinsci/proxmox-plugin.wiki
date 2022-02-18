@@ -56,7 +56,7 @@ The proxmox server node to use
 The virtual machine identifier on Proxmox node
 
 ### snapshotName - Revert Snapshot
-The snapshot to revert the virtual machine too when it is started. 
+The snapshot to revert the virtual machine to when it is started. 
 
 ### startVM - Start Virtual Machine
 The virtual machine will be started once the snapshot has been reverted. (Useful if the snapshot did not include RAM - and won't therefore be reverted in a running state).
